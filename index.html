@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connexion - Afriland First Bank</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <img src="images/logo.png" alt="Logo" class="logo" />
+    <h3>Bienvenue de retour!</h3>
+    <p>Veuillez saisir vos informations.</p>
+
+    <input type="text" id="loginUsernameInput" placeholder="Nom d'utilisateur" />
+    <div class="error" id="usernameError"></div>
+
+    <div class="password-container">
+      <input type="password" id="loginPasswordInput" placeholder="Mot de passe" />
+      <div class="password-toggle">
+        <img src="images/eye.png" alt="Show/Hide Password" />
+      </div>
+      <div class="error" id="passwordError"></div>
+    </div>
+
+    <a href="#">Mot de passe oublié?</a>
+    <button type="button" id="loginSubmitButton">Continuer</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

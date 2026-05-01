@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container, .verification-container {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-container img.logo, .verification-container img.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.login-container h3, .verification-container h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.login-container p, .verification-container p {
+  margin: 0 0 25px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"],
+.verification-container input[type="email"],
+.verification-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.login-container a, .verification-container a {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #007BFF;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-container a:hover, .verification-container a:hover {
+  text-decoration: underline;
+}
+
+.login-container button, .verification-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-container button:hover, .verification-container button:hover {
+  background-color: #0056b3;
+}
+
+.login-container .password-toggle, .verification-container .password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  z-index: 1;
+}
+
+.login-container .password-toggle img, .verification-container .password-toggle img {
+  width: 16px;
+  height: 16px;
+}
+
+.login-container .error, .verification-container .error {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
